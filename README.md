@@ -4,13 +4,6 @@
 
 VeloCity is an AI-powered real-time traffic monitoring system that processes live video streams to detect, track, classify, and count vehicles. It transforms raw traffic footage into structured analytics through computer vision, backend APIs, database storage, and an interactive dashboard.
 
-\<p align="center">
-&#x20; \<img src="assets/screenshots/dashboard.png" alt="VeloCity Dashboard" width="100%"/>
-\</p>
-
-\<p align="center">
-&#x20; \<b>YOLO11 · ByteTrack · OpenCV · FastAPI · PostgreSQL · React\</b>
-\</p>
 
 ---
 
@@ -287,6 +280,3 @@ GitHub: [@Jadhavsakshi7887](https://github.com/Jadhavsakshi7887)
 
 ---
 
-\<p align="center">   \<b>🚦 VeloCity — Making Every Movement Count.\</b> \</p>
-
-\<p align="center">   If you find this project interesting, consider giving it a ⭐ on GitHub! \</p>
