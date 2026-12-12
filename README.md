@@ -27,10 +27,12 @@ VeloCity is an AI-powered real-time traffic monitoring system that processes liv
 ## 🖥️ Dashboard Preview
 
 ### Main Dashboard
-![VeloCity Dashboard](videos/WhatsApp Image 2026-12-12 at 7.22.37 PM.jpeg)
+
+![VeloCity Dashboard](videos/WhatsApp%20Image%202026-12-12%20at%207.22.37%20PM.jpeg)
 
 ### Vehicle Analytics
-![Vehicle Analytics](video/analytics.png)
+
+![Vehicle Analytics](videos/WhatsApp%20Image%202026-12-12%20at%207.22.38%20PM.jpeg)
 
 ### Recent Vehicle Events
 
