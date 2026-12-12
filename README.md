@@ -100,33 +100,7 @@ VeloCity is an AI-powered real-time traffic monitoring system that processes liv
 | API Communication | REST API               |
 | Version Control   | Git, GitHub            |
 
-## 📂 Project Structure
 
-```text
-Vehical_Analytics/
-│
-├── backend/
-│   ├── main.py
-│   ├── vehicle_counting.py
-│   └── api_client.py
-│
-├── database/
-│
-├── frontend/
-│   ├── package.json
-│   └── src/
-│
-├── assets/
-│   └── screenshots/
-│       ├── dashboard.png
-│       ├── analytics.png
-│       └── vehicle-events.png
-│
-├── venv/
-├── start_velocity.bat
-├── .gitignore
-└── README.md
-```
 
 ## ⚙️ Installation & Setup
 
