@@ -22,21 +22,18 @@ VeloCity is an AI-powered real-time traffic monitoring system that processes liv
 | 📊 Interactive Dashboard   | Visualizes vehicle statistics, distribution, traffic direction, and recent events. |
 | 🖥️ One-Click Startup      | Launches the configured application components using a Windows BAT file.           |
 
+
+
 ## 🖥️ Dashboard Preview
 
 ### Main Dashboard
-
-
+![VeloCity Dashboard](video/dashboard.png)
 
 ### Vehicle Analytics
-
-
+![Vehicle Analytics](video/analytics.png)
 
 ### Recent Vehicle Events
-
-
-
-> Add your actual dashboard screenshots to `assets/screenshots/` using the filenames shown above.
+![Vehicle Events](video/vehicle-events.png)
 
 ---
 
